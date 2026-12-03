@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio | Programación Web I</title>
+  <link rel="stylesheet" href="../css/bootstrap-local.css">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">DWI<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#actividades">Actividades</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="student-hero" id="sobre-mi">
+    <div class="container student-intro">
+      <a class="back-link" href="../index.html">← Volver al portafolio grupal</a>
+      <p class="eyebrow">PORTAFOLIO INDIVIDUAL</p>
+      <h1>Henry Camacho</h1>
+      <p class="lead">Estudiante de Ingeniería en Sistemas Informáticos.</p>
+      <div class="skill-pills">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>Bootstrap</span><span>GitHub</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" id="actividades">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">MI RECORRIDO</p>
+        <h2>Actividades y proyectos.</h2>
+        <p>Cada actividad incluye su descripción, evidencia y enlace a la versión funcional.</p>
+      </div>
+
+      <div class="activity-grid" id="activityGrid">
+
+        <script>
+          // ===== EDITA AQUÍ EL TEXTO DE CADA TARJETA =====
+          // etiqueta:    texto pequeño de arriba (ej. "SERVIDOR PROXY")
+          // titulo:      título de la tarjeta
+          // descripcion: párrafo de la tarjeta
+          // captura:     nombre de la imagen dentro de la carpeta img ("" si no hay)
+          // Si dejas etiqueta o descripcion vacías ("") se muestra el texto "pendiente".
+          const actividades = {
+            2: { etiqueta: "TIPOS DE HOSTING", titulo: "Segunda actividad", descripcion: "Informe sobre hosting compartido, dedicado, VPS y Cloud: características, ventajas, desventajas y precios.", captura: "captura.png" },
+            3: { etiqueta: "SERVIDOR DE ALMACENAMIENTO", titulo: "Tercera actividad", descripcion: "Informe sobre un servidor de almacenamiento implementado con Samba en Ubuntu Server.", captura: "captura.png" },
+            5: { etiqueta: "REGLAS CSS", titulo: "Quinta actividad", descripcion: "Chistes de informática en párrafos aplicando reglas de color, fondo, selección por clase e hipervínculos.", captura: "Captura.png" },
+            6: { etiqueta: "MODELO DE CAJAS", titulo: "Sexta actividad", descripcion: "Creación de grupos de cajas diferentes con HTML y CSS.", captura: "captura.png" },
+            8: { etiqueta: "CREACIÓN DE CUENTAS", titulo: "Octava actividad", descripcion: "Creación de cuentas de GitLab y GitHub y edición de los perfiles.", captura: "captura.png" },
+            9: { etiqueta: "REPOSITORIO GIT", titulo: "Novena actividad", descripcion: "Repositorio sobre Git y GitHub creado con al menos 3 commits.", captura: "captura.png" },
+            10: { etiqueta: "ALTERNATIVAS", titulo: "Décima actividad", descripcion: "Investigación comparativa de alternativas a Git y a GitHub.", captura: "captura.png" },
+            11: { etiqueta: "BOOTSTRAP 1", titulo: "Undécima actividad", descripcion: "Práctica de los diferentes componentes de Bootstrap, como cards.", captura: "captua.png" },
+            12: { etiqueta: "BOOTSTRAP 2", titulo: "Duodécima actividad", descripcion: "Práctica del uso de grillas en Bootstrap.", captura: "captura.png" },
+            13: { etiqueta: "BOOTSTRAP LOCAL", titulo: "Decimotercera actividad", descripcion: "Sitio web usando Bootstrap de forma local.", captura: "captura.png" },
+            16: { etiqueta: "REPOSITORIO COMPARTIDO", titulo: "Decimosexta actividad", descripcion: "Creación de un repositorio compartido con un compañero.", captura: "captura.png" }
+          };
+          // ===== FIN DE LA ZONA EDITABLE =====
+
+          for (const i of Object.keys(actividades).map(Number)) {
+            const numero = String(i).padStart(2, "0");
+            const act = actividades[i];
+            const etiqueta = act.etiqueta || "EVIDENCIA POR AGREGAR";
+            const descripcion = act.descripcion || "Descripción pendiente de agregar.";
+            const imagen = act.captura
+              ? `<img src="actividades/actividad${numero}/img/${act.captura}" alt="Actividad ${numero}" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">`
+              : "";
+
+            document.write(`
+              <article class="activity-card">
+                <div class="activity-image">
+                  ${imagen}
+                  <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
+                  <span class="activity-number">${numero}</span>
+                </div>
+                <div class="activity-body">
+                  <div class="activity-meta">
+                    <span>${etiqueta}</span>
+                    <span>Programacion Web I</span>
+                  </div>
+                  <h3>${act.titulo}</h3>
+                  <p>${descripcion}</p>
+                  <a class="btn btn-outline"
+                    href="actividades/actividad${numero}/index.html">
+                    Ver actividad ↗
+                  </a>
+                </div>
+              </article>
+            `);
+          }
+        </script>
+
+      </div>
+
+      <div class="notice">
+        <strong>Antes de entregar:</strong>
+        agrega las capturas reales en las carpetas img, verifica los enlaces de vista previa y completa las actividades que falten.
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Henry Camacho</span>
+      <a href="../index.html">Volver al inicio ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
