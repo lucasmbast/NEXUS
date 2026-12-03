@@ -3,12 +3,12 @@
 Portafolio académico grupal de la asignatura Desarrollo Web I.
 
 ## Integrantes
-- Alejandro Gutierrez Soleto
+- Henry Camacho
 - Lucas Miranda Bastos
 
 ## Estructura
 - `index.html`: página principal del grupo.
-- `estudiante1/`: portafolio individual de Alejandro.
+- `estudiante3/`: portafolio individual de Henry camacho.
 - `estudiante2/`: portafolio individual del segundo integrante.
 - `css/`: estilos compartidos.
 - `js/`: JavaScript compartido.
