@@ -25,11 +25,11 @@
     <div class="container student-intro">
       <a class="back-link" href="../index.html">← Volver al portafolio grupal</a>
       <p class="eyebrow">PORTAFOLIO INDIVIDUAL</p>
-      <h1>Lucas Miranda Bastos</h1>
-      <p class="lead">Estudiante de ingeniería de sistemas con conocimientos en C++, HTML, GitHub, JavaScript y Cisco Packet Tracer.</p>
+      <h1>Josue Berton</h1>
+      <p class="lead">Estudiante de Ingeniería en Sistemas Informáticos.</p>
       <div class="skill-pills">
         <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        <span>GitHub</span><span>Cisco Packet Tracer</span><span>C++</span>
+        <span>Bootstrap</span><span>GitHub</span>
       </div>
     </div>
   </header>
@@ -44,63 +44,6 @@
 
       <div class="activity-grid" id="activityGrid">
 
-        <article class="activity-card">
-          <div class="activity-image">
-            <img src="actividades/actividad01/img/captura.png" alt="Actividad 01" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
-            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
-            <span class="activity-number">01</span>
-          </div>
-          <div class="activity-body">
-            <div class="activity-meta"><span>15 PAGINAS WEB</span><span>Programacion Web I</span></div>
-            <h3>Primera actividad</h3>
-            <p>Investigación de páginas web, direcciones IP, sistemas web, navegadores y tipos de páginas web.</p>
-            <a class="btn btn-outline" href="actividades/actividad01/index.html">Ver actividad ↗</a>
-          </div>
-        </article>
-
-        <article class="activity-card">
-          <div class="activity-image">
-            <img src="actividades/actividad02/img/Captura.png" alt="Actividad 02" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
-            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
-            <span class="activity-number">02</span>
-          </div>
-          <div class="activity-body">
-            <div class="activity-meta"><span>TIPOS DE HOSTING</span><span>Programacion Web I</span></div>
-            <h3>Segunda actividad</h3>
-            <p>Investigación de hosting compartido, dedicado, VPS y Cloud, sus características, ventajas, desventajas y precios.</p>
-            <a class="btn btn-outline" href="actividades/actividad02/index.html">Ver actividad ↗</a>
-          </div>
-        </article>
-
-        <article class="activity-card">
-          <div class="activity-image">
-            <img src="actividades/actividad03/img/captura.png" alt="Actividad 03" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
-            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
-            <span class="activity-number">03</span>
-          </div>
-          <div class="activity-body">
-            <div class="activity-meta"><span>SERVIDOR PROXY</span><span>Programacion Web I</span></div>
-            <h3>Tercera actividad</h3>
-            <p>Informe y exposición sobre un servidor Proxy.</p>
-            <a class="btn btn-outline" href="actividades/actividad03/index.html">Ver actividad ↗</a>
-          </div>
-        </article>
-
-        <article class="activity-card">
-          <div class="activity-image">
-            <img src="actividades/actividad04/img/captura.png" alt="Actividad 04" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
-            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
-            <span class="activity-number">04</span>
-          </div>
-          <div class="activity-body">
-            <div class="activity-meta"><span>Auditoria HTML</span><span>Programacion Web I</span></div>
-            <h3>Cuarta actividad</h3>
-            <p>Auditoria de paginas asignadas por el profesor para revisar su codigo fuente y las etiquetas que tenia la pagina</p>
-            <a class="btn btn-outline" href="actividades/actividad04/index.html">Ver actividad ↗</a>
-          </div>
-        </article>
-
-        <!-- Actividades del 05 al 16 -->
         <script>
           // ===== EDITA AQUÍ EL TEXTO DE CADA TARJETA =====
           // etiqueta:    texto pequeño de arriba (ej. "SERVIDOR PROXY")
@@ -109,18 +52,22 @@
           // captura:     nombre de la imagen dentro de la carpeta img ("" si no hay)
           // Si dejas etiqueta o descripcion vacías ("") se muestra el texto "pendiente".
           const actividades = {
-            5:  { etiqueta: "CSS Y STYLE", titulo: "Quinta actividad",        descripcion: "En parrafos, colocar 3 chistes, aplicar reglas de color y fondo, 2 hipervinculos, pintar seleccionando por clase y una lista de 3 lenguajes de programacion, pintar cada lengu", captura: "Captura.png" },
-            6:  { etiqueta: "Modelo de cajas", titulo: "Sexta actividad",         descripcion: "Hacer 3 cajas diferentes en html ", captura: "Captura.png" },
-            7:  { etiqueta: "Color, tipografia y iconografia", titulo: "Séptima actividad",       descripcion: "Hacer un informe sobres los diferentes usos de colores, tipografias y iconografias en html con ejemplos", captura: "Captura.png" },
-            8:  { etiqueta: "Creacion de cuentas", titulo: "Octava actividad",        descripcion: "Crear cuentas de gitlab y github con nuestros correos y editar los perfiles", captura: "Captura.png" },
-            9:  { etiqueta: "Repositorio GIT", titulo: "Novena actividad",        descripcion: "Crear un repositarioa que hable sobre git y github con IA utilizando al menos 3 commits", captura: "Captura.png" },
-            10: { etiqueta: "Alternativas", titulo: "Décima actividad",        descripcion: "Realizar un informe sobre 3 alternativas a Git y 3 a GitHub", captura: "Captura.png" },
-            11: { etiqueta: "BOOTSTRAP 1", titulo: "Practica de los diferentes usos que tiene BOOTSTRAP",      descripcion: "", captura: "Captura.png" },
-            12: { etiqueta: "BOOTSTRAP 2", titulo: "Duodécima actividad",     descripcion: "Practica del uso de grillas en BOOTSTRAP", captura: "Captura.png" },
-            13: { etiqueta: "BOOTSTRAP local", titulo: "Decimotercera actividad", descripcion: "Uso de BOOTSTRAP descargandolo de forma local realizando un album con varias opciones", captura: "Captura.png" },
-            14: { etiqueta: "Album de pandas", titulo: "Decimocuarta actividad",  descripcion: "Elegir entre las opcioes de muestra de BOOTSTRAP y colocar una que en este caso es un album ", captura: "Captura.png" },
-            15: { etiqueta: "Mapa mental", titulo: "Decimoquinta actividad",  descripcion: "Mapa mental sobre el consumo de APIs", captura: "Captura.png" },
-            16: { etiqueta: "Repositorio compartido", titulo: "Decimosexta actividad",   descripcion: "Creacion de un repositorio compartido con un compañero que muestre 2 servicios diferentes", captura: "Captura.png" }
+            1: { etiqueta: "PÁGINAS WEB E IP", titulo: "Primera actividad", descripcion: "Búsqueda de 15 páginas web y obtención de sus direcciones IP mediante comandos y capturas.", captura: "captura.png" },
+            2: { etiqueta: "HOSTING VPS Y CLOUD", titulo: "Segunda actividad", descripcion: "Informe grupal sobre hosting VPS y hosting Cloud: qué son, cómo funcionan, ventajas y diferencias.", captura: "Captura.png" },
+            3: { etiqueta: "SERVIDOR DE ALMACENAMIENTO", titulo: "Tercera actividad", descripcion: "Informe sobre un servidor de almacenamiento implementado con Samba en Ubuntu Server.", captura: "captura.png" },
+            4: { etiqueta: "CUESTIONARIOS DE SERVIDORES", titulo: "Cuarta actividad", descripcion: "Respuestas de los cuestionarios sobre tipos de servidores, como el servidor de base de datos y su función dentro de una red.", captura: "captura.png" },
+            5: { etiqueta: "TABLAS Y FORMULARIOS", titulo: "Quinta actividad", descripcion: "Práctica de tablas de datos y formularios en HTML.", captura: "Captura.png" },
+            6: { etiqueta: "REGLAS CSS", titulo: "Sexta actividad", descripcion: "Chistes de informática aplicando reglas CSS de color y fondo.", captura: "Captura.png" },
+            7: { etiqueta: "CSS EXTERNO", titulo: "Séptima actividad", descripcion: "Página HTML que aplica sus estilos desde una hoja CSS externa.", captura: "Captura.png" },
+            8: { etiqueta: "MODELO DE CAJAS", titulo: "Octava actividad", descripcion: "Ejemplos de cajas con HTML y CSS.", captura: "Captura.png" },
+            9: { etiqueta: "BOOTSTRAP", titulo: "Novena actividad", descripcion: "Práctica de componentes de Bootstrap, como formularios y ventanas modales.", captura: "Captura.png" },
+            10: { etiqueta: "MAQUETA DE BLOG", titulo: "Décima actividad", descripcion: "Maqueta de un blog hecha en clase, con columnas y secciones de título, menú y contenido.", captura: "Captura.png" },
+            11: { etiqueta: "BOOTSTRAP LOCAL", titulo: "Undécima actividad", descripcion: "Sitio sobre Dragon Ball con Bootstrap descargado de forma local, con menú de navegación y carrusel.", captura: "Captura.png" },
+            12: { etiqueta: "PÁGINA PROFESIONAL", titulo: "Duodécima actividad", descripcion: "Página web profesional personal hecha con Bootstrap, con secciones de experiencia y formación.", captura: "Captura.png" },
+            13: { etiqueta: "CUENTA DE GITHUB", titulo: "Decimotercera actividad", descripcion: "Creación de la cuenta de GitHub y edición del perfil.", captura: "Captura.png" },
+            14: { etiqueta: "GUÍA DE GIT Y GITHUB", titulo: "Decimocuarta actividad", descripcion: "Repositorio con una guía sobre Git y GitHub.", captura: "Captura.png" },
+            15: { etiqueta: "TRABAJO COLABORATIVO", titulo: "Decimoquinta actividad", descripcion: "Repositorio compartido con un compañero para trabajar de forma colaborativa.", captura: "Captura.png" },
+            16: { etiqueta: "ALTERNATIVAS A GIT Y GITHUB", titulo: "Decimosexta actividad", descripcion: "Investigación sobre alternativas a Git y GitHub: otros sistemas de control de versiones y plataformas de alojamiento de código.", captura: "Captura.png" }
           };
           // ===== FIN DE LA ZONA EDITABLE =====
 
@@ -168,7 +115,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>Lucas Miranda Bastos</span>
+      <span>Josue Berton</span>
       <a href="../index.html">Volver al inicio ↑</a>
     </div>
   </footer>
